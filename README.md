@@ -41,4 +41,4 @@ Build a basic UI for a Library Management System
 
 The website will open in your browser
 
-No server required ✅
+No server required 
